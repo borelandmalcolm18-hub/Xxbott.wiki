@@ -1,1 +1,1 @@
-Welcome to the Xxbott wiki!
+[text](url)Welcome to the Xxbott wiki!
